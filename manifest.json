@@ -1,0 +1,16 @@
+{
+  "name": "Inventaire ASP",
+  "short_name": "Inventaire",
+  "description": "Saisie de l'inventaire physique – ASP Distribution",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f2a52",
+  "theme_color": "#0f2a52",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
